@@ -4,6 +4,10 @@ Distribución independiente de datos en español. El paquete V56 contiene 575.43
 
 La Release etiquetada **V56**, accesible desde Releases en este repositorio, ofrece el ZIP original y su archivo SHA-256. La descarga y reutilización de los datos no requieren el juego, registro, pago, contraseña ni conexión durante una partida. Los archivos automáticos «Source code» de GitHub contienen los avisos de este repositorio; el diccionario completo está en el activo ZIP cuyo nombre comienza MACACO-LOCO-DATOS-LINGUISTICOS.
 
+## Complemento lingüístico V81
+
+Las nuevas adaptaciones editoriales y sus atribuciones están en [Release V81](https://github.com/alenumero8/macaco-loco-datos-linguisticos/releases/tag/V81). Descargar el activo `MACACO-LOCO-DATOS-LINGUISTICOS-COMPLEMENTO-V81.zip`; incluye el índice de las 23 pistas nuevas/modificadas. Sólo léxico, acepciones, fuentes y licencias, sin niveles, tableros o código del juego. Datos derivados CC BY-SA 4.0. La [Release V56](https://github.com/alenumero8/macaco-loco-datos-linguisticos/releases/tag/V56) y sus archivos históricos permanecen intactos.
+
 ## Licencias y atribución
 
 © Colaboradores de Wikcionario; autores e historiales por entrada. Extracción Kaikki.org / Wiktextract. Volcado 2026-11-01 y extracción 2026-11-02; revisión y SHA de la fuente en [FUENTES.json](FUENTES.json).
